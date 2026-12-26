@@ -5293,23 +5293,6 @@
                 </vehicledetails>
             </required>
         </mod>
-        <mod>
-            <id>b34bb054-b98d-418c-a06a-41e3b00c628e</id>
-            <name>Electromagnetic Layered Reactive Armor (ELRA)</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>18R</avail>
-            <category>Protection</category>
-            <cost>Rating * 25000</cost>
-            <rating>4</rating>
-            <slots>Rating * 2</slots>
-            <required>
-                <oneof>
-                    <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
-                    <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
-                </oneof>
-            </required>
-        </mod>
 
         <mod>
             <id>48a714f9-34c3-499a-bfb1-e0611fed2310</id>
