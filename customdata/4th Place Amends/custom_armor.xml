@@ -751,20 +751,6 @@ f
       <page>84</page>
     </mod>
 
-      <mod>
-      <id>68e749dc-f3fb-4679-ab24-d5355725231b</id>
-      <name>Stealth Weave</name>
-      <category>General</category>
-      <armor>0</armor>
-      <maxrating>6</maxrating>
-      <armorcapacity>FixedValues([1],[2],[3],[4],[5],[6])</armorcapacity>
-      <avail>Rating * 4</avail>
-      <cost>Rating * 5000</cost>
-      <source>4PR</source>
-      <page>1</page>
-    </mod>
-
-
     <mod>
       <id>5fc2cd8c-559d-475f-8cbb-bc82447dd036</id>
       <name>Ballistic Hood</name>

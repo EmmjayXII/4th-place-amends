@@ -475,67 +475,6 @@
             </notes>
         </vehicle>
         <vehicle>
-            <id>22fc9aea-9154-44c3-b910-df93a7fe6548</id>
-            <name>Ares Shadow Strider</name>
-            <page>1</page>
-            <source>4PR</source>
-            <accel>2</accel>
-            <armor>24</armor>
-            <avail>24F</avail>
-            <body>14</body>
-            <category>Corpsec/Police/Military</category>
-            <cost>421000</cost>
-            <handling>6</handling>
-            <pilot>3</pilot>
-            <seats>1</seats>
-            <sensor>4</sensor>
-            <speed>6</speed>
-            <gears>
-                <gear>
-                    <name>Sensor Array</name>
-                    <rating>4</rating>
-                    <maxrating>6</maxrating>
-                </gear>
-            </gears>
-            <mods>
-                <name>Drone Leg</name>
-                <name>Drone Leg</name>
-                <name rating="3">Signature Masking</name>
-                <name rating="2">Life Support</name>
-                <name>Rigger Interface</name>
-                <name>Suncell</name>
-                <name>Multifuel Engine</name>
-                <name>MIL-STD (ground)</name>
-                <name>Milspec Frame</name>
-                <name>Assembly/Disassembly</name>
-                <name rating="4">Milspec Plates</name>
-            </mods>
-            <weaponmounts>
-                <weaponmount>
-                    <control>Remote</control>
-                    <flexibility>Flexible</flexibility>
-                    <size>Heavy</size>
-                    <visibility>External</visibility>
-                </weaponmount>
-                <weaponmount>
-                    <control>Remote</control>
-                    <flexibility>Flexible</flexibility>
-                    <size>Heavy</size>
-                    <visibility>External</visibility>
-                </weaponmount>
-                <weaponmount>
-                    <control>Remote</control>
-                    <flexibility>Flexible</flexibility>
-                    <size>Superheavy</size>
-                    <visibility>External</visibility>
-                </weaponmount>
-            </weaponmounts>
-
-            <notes>The Drone Legs have Agility 3 and Strength 12, the agility may not be improved past 6 even if a
-                better pilot system is installed.
-            </notes>
-        </vehicle>
-        <vehicle>
             <id>355071ef-2726-4bcf-aac3-ae6f7a132938</id>
             <name>Crotch Rocker</name>
             <page>62</page>
