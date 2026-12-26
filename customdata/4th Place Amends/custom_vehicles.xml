@@ -5307,40 +5307,6 @@
         </mod>
 
         <mod>
-            <id>9d08b91d-7f33-4209-8add-709e12e40280</id>
-            <name>Smart Ram Plate</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>12R</avail>
-            <category>Weapons</category>
-            <cost>1000* Body</cost>
-            <slots>2</slots>
-        </mod>
-
-        <mod>
-            <id>3e68fd03-3e4b-4e93-9e5c-1bb79a8ee1aa</id>
-            <name>Mana Resistant Sensors</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>14R</avail>
-            <category>Electronics</category>
-            <cost>6000*Sensor</cost>
-            <slots>1</slots>
-        </mod>
-
-        <mod>
-            <id>c2715867-bc2b-40a0-8af7-1e298d08a960</id>
-            <name>Reflective Hull</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>18R</avail>
-            <category>Protection</category>
-            <cost>2000*Body</cost>
-            <slots>3</slots>
-        </mod>
-
-
-        <mod>
             <id>a4a45888-d2b8-4db4-a976-60b4786264ad</id>
             <name>Active Fire Control</name>
             <page>1</page>
