@@ -5176,39 +5176,6 @@
             <rating>0</rating>
             <slots>5</slots>
         </mod>
-        <mod>
-            <id>39d416d3-40df-45c1-98e7-41e8b50f0964</id>
-            <name>Secondary Engine</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>Rating*8</avail>
-            <category>Powertrain</category>
-            <cost>(Acceleration+Speed)*20000 * Rating</cost>
-            <rating>2</rating>
-            <slots>FixedValues(8,20)</slots>
-            <bonus>
-                <accel>+Rating</accel>
-                <offroadaccel>+Rating</offroadaccel>
-                <offroadspeed>+Rating</offroadspeed>
-                <speed>+Rating</speed>
-            </bonus>
-        </mod>
-
-        <mod>
-            <id>f464f238-35e9-4f5d-bfb4-db4d96781359</id>
-            <name>Sidecar</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>6</avail>
-            <category>Body</category>
-            <cost>2000</cost>
-            <rating>0</rating>
-            <bonus>
-                <handling>-1</handling>
-                <body>+3</body>
-            </bonus>
-            <slots>0</slots>
-        </mod>
 
         <mod>
             <id>a4a45888-d2b8-4db4-a976-60b4786264ad</id>
