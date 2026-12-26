@@ -5100,31 +5100,6 @@
             <category>Body</category>
             <cost>0</cost>
         </mod>
-        <mod>
-            <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
-            <name>Structural Integrity</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>Rating * 6</avail>
-            <rating>floor(Body *0.2)</rating>
-            <category>Body</category>
-            <slots>Rating * 2</slots>
-            <cost>Rating * 6000</cost>
-            <conditionmonitor>+Rating</conditionmonitor>
-            <forbidden>
-                <oneof>
-                    <vehicledetails>
-                        <body operation="greaterthanequals">30</body>
-                    </vehicledetails>
-                    <vehicledetails>
-                        <name>Ares Shadow Strider</name>
-                    </vehicledetails>
-                </oneof>
-            </forbidden>
-            <bonus>
-                <conditionmonitor>+Rating</conditionmonitor>
-            </bonus>
-        </mod>
 
         <mod>
             <id>d911ae20-cdc6-4162-a715-9f989fc93e40</id>
@@ -5165,18 +5140,6 @@
                 </oneof>
             </required>
         </mod>
-        <mod>
-            <id>ef1e9759-82e6-43c3-8289-2bbb8fe0db00</id>
-            <name>Overdrive Module</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>14R</avail>
-            <category>Powertrain</category>
-            <cost>Body * 10000</cost>
-            <rating>0</rating>
-            <slots>5</slots>
-        </mod>
-
         <mod>
             <id>a4a45888-d2b8-4db4-a976-60b4786264ad</id>
             <name>Active Fire Control</name>
