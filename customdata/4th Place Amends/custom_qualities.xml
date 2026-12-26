@@ -2421,126 +2421,14 @@
         <quality>
             <id>b494aa78-0582-44f6-9ee3-dd0e7d90387a</id>
             <name>It Just Has To Fit</name>
-            <karma>15</karma>
+            <karma>8</karma>
             <category>Positive</category>
+            <limit>3</limit>
             <doublecareer>False</doublecareer>
             <bonus/>
             <source>4PR</source>
             <page>1</page>
-            <notes>Allow the ability to build skillrank/4 mod at half the capactiy cost but 50% extra nuyen (body or
-                power)
-            </notes>
-        </quality>
-
-        <quality>
-            <id>780d9c55-9f44-44df-b119-32a35d5ca4c3</id>
-            <name>Armaments Expert</name>
-            <karma>15</karma>
-            <category>Positive</category>
-            <doublecareer>False</doublecareer>
-            <bonus/>
-            <source>4PR</source>
-            <page>1</page>
-            <notes>Allow the ability to build in skillrank/4 mods at half the capactiy cost but 50% extra nuyen(weapon
-                or elec)
-            </notes>
-        </quality>
-
-        <quality>
-            <id>c06e8bd7-698a-461d-bd75-390a3cd0bbc4</id>
-            <name>DIY Engineer</name>
-            <karma>10</karma>
-            <category>Positive</category>
-            <doublecareer>True</doublecareer>
-            <bonus/>
-            <source>4PR</source>
-            <page>1</page>
-            <notes>10%+5%per 2 ranks discount on vehicle mods, spec is 2 ranks for subtype</notes>
-        </quality>
-
-        <quality>
-            <id>ef4e0746-4e00-425f-b6bc-50dbb7192b88</id>
-            <name>Combat Rigger</name>
-            <karma>6</karma>
-            <category>Positive</category>
-            <doublecareer>True</doublecareer>
-            <bonus/>
-            <source>4PR</source>
-            <page>1</page>
-            <notes>Allows simple firing mode when using control vehicle at -2 penalty</notes>
-        </quality>
-
-        <quality>
-            <id>1fa43494-a806-4025-a358-1d0990fa48e6</id>
-            <name>Gunnery Mastery</name>
-            <karma>7</karma>
-            <category>Positive</category>
-            <doublecareer>True</doublecareer>
-            <bonus/>
-            <source>4PR</source>
-            <page>1</page>
-            <required>
-                <oneof>
-                    <skill>
-                        <name>Gunnery</name>
-                        <val>5</val>
-                    </skill>
-                </oneof>
-            </required>
-
-            <notes>Allows shooting vehicle weapons as a simple in simple firing modes</notes>
-        </quality>
-
-        <quality>
-            <id>18ea6800-017c-4c0e-a99b-ecd8fdecd212</id>
-            <name>Spell Sniper</name>
-            <karma>10</karma>
-            <category>Positive</category>
-            <doublecareer>False</doublecareer>
-            <bonus/>
-            <source>4PR</source>
-            <page>1</page>
-            <notes>Allows Vehicle called shots with physical non aoe combat spells and may treat them as penetrating
-                weapons for barriers
-            </notes>
-            <required>
-                <oneof>
-                    <skill>
-                        <name>Archery</name>
-                        <val>5</val>
-                    </skill>
-                    <skill>
-                        <name>Automatics</name>
-                        <val>5</val>
-                    </skill>
-                    <skill>
-                        <name>Directed Energy Weapons</name>
-                        <val>5</val>
-                    </skill>
-                    <skill>
-                        <name>Heavy Weapons</name>
-                        <val>5</val>
-                    </skill>
-                    <skill>
-                        <name>Longarms</name>
-                        <val>5</val>
-                    </skill>
-                    <skill>
-                        <name>Pistols</name>
-                        <val>5</val>
-                    </skill>
-                    <skill>
-                        <name>Spray Weapons</name>
-                        <val>5</val>
-                    </skill>
-
-                    <skill>
-                        <name>Throwing Weapons</name>
-                        <val>5</val>
-                    </skill>
-                </oneof>
-            </required>
-
+            <notes>Allow the ability to build in one powertrain mod at half the capactiy cost but 50% extra nuyen (extended threshold with availabilitX2</notes>
         </quality>
 
         <quality>
@@ -3303,12 +3191,12 @@
         <quality>
             <id>4c9603ac-81f1-4114-a66b-d663e63c9a44</id>
             <name>Mobile Architect</name>
-            <karma>5</karma>
+            <karma>3</karma>
             <category>Positive</category>
             <bonus/>
             <source>4PR</source>
             <page>1</page>
-            <notes>Allows To save some seats otherwise lost to the living space modification</notes>
+            <notes>Allows to save some seats otherwise lost to the living space modification</notes>
         </quality>
 
 
@@ -3368,21 +3256,6 @@
                 </allof>
                  </required>
             <notes></notes>
-        </quality>
-        <quality>
-            <id>1722980a-4b51-4c34-a1f7-c5934e9672bc</id>
-            <name>Extended Black Market Pipeline</name>
-            <karma>12</karma>
-            <category>Positive</category>
-            <bonus>
-                <blackmarketdiscount/>
-                <selectcontact/>
-            </bonus>
-            <requires>
-                <quality>Black Market Pipeline</quality>
-            </requires>
-            <source>RF</source>
-            <page>145</page>
         </quality>
 
     </qualities>
