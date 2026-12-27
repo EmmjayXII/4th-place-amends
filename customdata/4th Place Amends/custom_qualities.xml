@@ -2432,64 +2432,6 @@
         </quality>
 
         <quality>
-            <id>0dd183a3-85ce-4029-9de5-9b6aa1eb539c</id>
-            <name>Special vehicle mods</name>
-            <karma>5</karma>
-            <category>Positive</category>
-            <limit>20</limit>
-
-            <source>4PR</source>
-            <page>1</page>
-
-
-            <quality>
-                <id>b643aedf-171e-4fe6-b6ca-f5d476bc6a93</id>
-                <name>Traveling magician</name>
-                <karma>10</karma>
-                <category>Positive</category>
-                <canbuywithspellpoints>True</canbuywithspellpoints>
-                <doublecareer>False</doublecareer>
-                <bonus/>
-                <required>
-                    <allof>
-                        <magenabled/>
-                        <quality>Spiritual Lodge</quality>
-                    </allof>
-                    <oneof>
-                        <group>
-                            <skill>
-                                <name>Arcana</name>
-                                <val>5</val>
-                            </skill>
-                            <skill>
-                                <name>Magical Theory</name>
-                                <val>5</val>
-                                <type>Knowledge</type>
-                            </skill>
-                        </group>
-                        <group>
-                            <skill>
-                                <name>Arcana</name>
-                                <val>3</val>
-                            </skill>
-                            <skill>
-                                <name>Magical Theory</name>
-                                <val>3</val>
-                                <type>Knowledge</type>
-                            </skill>
-                            <tradition>Romani</tradition>
-                        </group>
-                    </oneof>
-                </required>
-                <source>4PR</source>
-                <page>1</page>
-                <notes>Each rank allows treating another tradition as if you were native</notes>
-            </quality>
-
-
-        </quality>
-
-        <quality>
             <id>684e5975-0661-4de6-a597-86dbd58721ff</id>
             <name>Improved Tactical Network</name>
             <karma>20</karma>
