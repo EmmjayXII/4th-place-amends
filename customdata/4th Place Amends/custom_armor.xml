@@ -703,11 +703,9 @@
         <name>Chemical Seal</name>
         <name rating="6">Insulation</name>
         <name rating="6">Fire Resistance</name>
-        <name rating="6">Thermal Damping</name>
         <name rating="6">Radiation Shielding</name>
         <name rating="4">Thermal Damping</name>
         <name rating="6">Solar Power Cells</name>
-        <name rating="6">Cooling</name>
         <name>Custom Fit</name>
         <name>Gear Access</name>
       </mods>
@@ -787,52 +785,6 @@ f
       <page>1</page>
       <notes>Can be added manually for free to the HEC suit(separated because technical chummer issue)</notes>
     </mod>
-
-
-      <mod>
-      <id>7cb9f9b6-537d-4c8f-b139-82e140beeae0</id>
-      <name>Space adapted</name>
-      <category>General</category>
-      <armor>0</armor>
-      <maxrating>1</maxrating>
-      <armorcapacity>0</armorcapacity>
-      <avail>+4</avail>
-      <cost>30000</cost>
-            <required>
-              <oneof>
-                <parentdetails>
-          <name>Adaptive Garments HEC Suit</name>
-        </parentdetails>
-              </oneof>
-      </required>
-      <source>4PR</source>
-      <page>1</page>
-      <notes>Provides the benefits of a space suit when activated, removes agi and reaction penalty</notes>
-    </mod>
-
-
-      <mod>
-      <id>62651486-72b9-499b-8b0c-d984db81f5bd</id>
-      <name>Myrmidon GravMod</name>
-      <category>General</category>
-      <armor>0</armor>
-      <maxrating>1</maxrating>
-      <armorcapacity>[4]</armorcapacity>
-      <avail>+4</avail>
-      <cost>50000</cost>
-            <required>
-              <oneof>
-        <parentdetails>
-          <name>AresSpace Myrmidon Aerospace Suit</name>
-        </parentdetails>
-              </oneof>
-      </required>
-      <source>4PR</source>
-      <page>1</page>
-      <notes>Can be added manually for free to the HEC suit(separated because technical chummer issue)</notes>
-    </mod>
-
-
 
       <mod>
       <id>03719dda-bc41-4ddf-8267-7002628163f7</id>
