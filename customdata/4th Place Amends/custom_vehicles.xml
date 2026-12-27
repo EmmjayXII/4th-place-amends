@@ -482,7 +482,7 @@
             <accel>1/2</accel>
             <armor>12</armor>
             <avail>20R</avail>
-            <body>8</body>
+            <body>6</body>
             <category>Bikes</category>
             <cost>250000</cost>
             <handling>6/4</handling>
@@ -490,11 +490,6 @@
             <seats>1</seats>
             <sensor>4</sensor>
             <speed>1/2</speed>
-            <powertrainmodslots>4</powertrainmodslots>
-            <bodymodslots>4</bodymodslots>
-            <protectionmodslots>4</protectionmodslots>
-            <weaponmodslots>4</weaponmodslots>
-            <electromagneticmodslots>4</electromagneticmodslots>
             <gears>
                 <gear>
                     <name>Sensor Array</name>
@@ -502,9 +497,7 @@
                     <maxrating>6</maxrating>
                 </gear>
             </gears>
-            <notes>The Speed and Accel are typically controlled by a governor
-                system. When disengaged, these Attributes both become 2 instead but the handling gets reduced to 4. Its
-                speed tier is always 5
+            <notes>The Speed and Accel are typically controlled by a governor system. When disengaged, these Attributes both become 2 instead but the handling gets reduced to 4. Its speed tier is always 5
             </notes>
         </vehicle>
         <vehicle>
@@ -965,7 +958,7 @@
             <name>Sky Whale</name>
             <page>60</page>
             <source>SL</source>
-            <accel>2</accel>
+            <accel>3</accel>
             <armor>14</armor>
             <avail>36R</avail>
             <body>14</body>
@@ -974,8 +967,7 @@
             <handling>4</handling>
             <pilot>6</pilot>
             <sensor>6</sensor>
-            <speed>2</speed>
-            <bodymodslots>4</bodymodslots>
+            <speed>4</speed>
             <gears>
                 <gear>
                     <name>Sensor Array</name>
@@ -990,7 +982,7 @@
             <name>Sprawl Wanderer</name>
             <page>61</page>
             <source>SL</source>
-            <accel>1</accel>
+            <accel>2</accel>
             <armor>8</armor>
             <avail>24R</avail>
             <body>14</body>
