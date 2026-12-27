@@ -277,13 +277,6 @@
                 </selectquality>
             </bonus>
         </quality>
-        <quality> <!-- Alchemical Armorer-->
-            <id>e508350b-f61d-4878-bd6d-98f8c9e3588b</id>
-            <karma>10</karma>
-            <bonus amendoperation="remove">
-                <addspell alchemical="True">Alter Ballistics</addspell>
-            </bonus>
-        </quality>
 
         <quality>
             <!-- Black Market Pipeline -->

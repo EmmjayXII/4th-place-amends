@@ -77,21 +77,6 @@
             <name>Necro Summoning</name>
             <hide/>
         </spell>
-
-        <spell>
-            <id>243313e6-a9af-456a-9631-6581d869aa02</id>
-            <name>Alter Ballistics</name>
-            <page>51</page>
-            <source>FA</source>
-            <category>Manipulation</category>
-            <damage>0</damage>
-            <descriptor>Physical</descriptor>
-            <duration>I</duration>
-            <dv>F-2</dv>
-            <range>T</range>
-            <type>P</type>
-        </spell>
-
         <spell>
             <!-- Lash -->
             <id>d5312f77-833f-4942-93e5-0a109996bca6</id>
